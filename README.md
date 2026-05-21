@@ -21,3 +21,4 @@ A Retrieval-Augmented Generation (RAG) system for analyzing patient medical repo
 
 ## Author
 Zainab Arshad
+Namra Fatima
